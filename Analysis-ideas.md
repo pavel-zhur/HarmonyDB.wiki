@@ -8,28 +8,23 @@
 
 ## Potential Analysis:
 - Quick subsequence search capability.
-- Tree structure for musical elements, similar to [Hooktheory](https://www.hooktheory.com/theorytab).
-- Identification of repeating loops.
-- Analysis of transitions between cycles.
-- Loop cohesion and frequency of complete coverage.
-- Possible embellishments of the loops (possible additives, basses).
-- Tonality determination.
-- Options for chord substitution within loops and their variations.
-- Modulation options – potential transitions and their implementation.
-- Modulation detection.
-- Compatibility with other loops.
-- Bridge creation ideas.
-- Harmonic analysis.
-- Cycle exit maps.
-- Statistical popularity of cycles.
-- Identification of odd harmonies and borrowed chords, including mode deviations.
-- Chords borrowed from other tonalities without modulation and their cycle possibilities.
-- Suggestions for chord progressions at any point in a song.
-- Song evaluation and discovery:
-  - Aesthetically pleasing.
-  - Unusual elements.
-  - Similarity by unknown parameters, with explanations.
-- Mood clustering (including lyrics).
-- Songs that can be played with minimal barre chords.
-- Finding songs with familiar chords.
-- Calculating song uniqueness.
+- Analysis of how different chord sequences can continue, similar to that of the [Hooktheory TheoryTab DB](https://www.hooktheory.com/theorytab). It will allow you to drill down the tree of possible progression continuation variants, with probabilities and examples of songs.
+- Highlighting of found sequences and repeating loops in the song.
+- Analysis and statistics of transitions from one sequence to another.
+- Statistics on how often a loop tends to cover the whole song.
+- Analyze the relationship between loops, how often they occur together in the same song (compatibility), and perhaps identify clusters of sequences that are more likely to occur together.
+- Statistics of possible extra notes in the chords in the sequences (possible 7 / 9 / 11 / 13, bass notes, etc.) - and how it depends on the chord sequence.
+- Tonality detection - what key is the song in?
+- Chord substitution options within loops and their variations.
+- Modulation detection - e.g. find songs with modulations 3 steps up, or how likely are the popular sequences to be in the songs with modulations, or find songs with modulations by a given artist, etc.
+- Modulation options - possible transitions and their exact mechanisms, their connection points to the main sequences, etc.
+- Bridge creation ideas based on existing bridges in songs with similar chord sequences, popularity of different bridges in different genres, etc.
+- Harmonic analysis - detection and naming of chord functions in a given context, and detection of peculiarities of the development of song harmony in a given song.
+- Display of maps showing how and where a given chord sequence loop may exit, with probabilities, and allowing to drill down into them.
+- Display the statistical popularity of chord progressions in a given song.
+- Calculate and display the harmonic uniqueness of songs and specific chords in a given context, allowing you to find the most unique songs or chords.
+- Search for strange harmonies, mode deviations, borrowed chords, etc.
+- What chord could be played instead in this spot? How can this sequence be altered?
+- Enriching the database with data on genres, years, countries, allowing to include corresponding filters in queries and view corresponding output from queries, make corresponding grouping of results, etc.
+- Work with unknown parameters. Search and evaluate beautiful or unusual songs by unknown parameters, try to identify these parameters and specific features, analyze the resulting data.
+- Clustering moods or themes of songs based on lyrics using OpenAI GPT, trying to find relationships between moods and harmonies.
